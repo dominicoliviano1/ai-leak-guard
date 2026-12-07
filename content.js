@@ -37,12 +37,12 @@
       const root = host.attachShadow({ mode: 'closed' });
       root.innerHTML = `
         <style>
-          .bg{position:fixed;inset:0;background:rgba(0,0,0,.5);display:grid;place-items:center;z-index:2147483647;font:14px/1.4 system-ui,sans-serif}
+          .bg{color-scheme:light;position:fixed;inset:0;background:rgba(0,0,0,.5);display:grid;place-items:center;z-index:2147483647;font:14px/1.4 system-ui,sans-serif}
           .box{background:#fff;color:#111;border-radius:10px;padding:20px 22px;max-width:420px;box-shadow:0 10px 40px rgba(0,0,0,.3)}
           h2{margin:0 0 8px;font-size:17px;color:#b42318}
           ul{margin:8px 0 16px;padding-left:20px}
           .row{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
-          button{font:inherit;padding:7px 12px;border-radius:6px;border:1px solid #ccc;background:#f5f5f5;cursor:pointer}
+          button{font:inherit;padding:7px 12px;border-radius:6px;border:1px solid #ccc;background:#f5f5f5;color:#111;cursor:pointer}
           button.primary{background:#1d4ed8;border-color:#1d4ed8;color:#fff}
           button:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
         </style>
