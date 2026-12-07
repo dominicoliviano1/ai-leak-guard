@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+  body { justify-content: center; }
+  .cap { padding-top: 0; }
+  .grid { display: grid; grid-template-columns: repeat(3, 340px); gap: 22px; margin-top: 10px; }
+  .card { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); border-radius: 14px; padding: 28px 26px; min-height: 160px; }
+  .card h3 { margin: 0 0 10px; font-size: 24px; }
+  .card p { margin: 0; color: #c7d2fe; font-size: 17px; }
+  .sites { margin: 40px 0 0; font-size: 20px; color: #e0e7ff; }
+</style></head>
+<body>
+  <div class="cap"><img src="../../icons/icon128.png" alt=""><div>
+    <h1>Built for privacy from the start</h1>
+    <p>Everything is checked in your browser. Nothing you type is ever sent anywhere.</p>
+  </div></div>
+  <div class="grid">
+    <div class="card"><h3>🔑 API keys</h3><p>AWS, OpenAI, Anthropic, Google, Stripe, Slack, GitHub</p></div>
+    <div class="card"><h3>🔐 Private keys</h3><p>RSA, EC and OpenSSH private key blocks</p></div>
+    <div class="card"><h3>🗄️ Connection strings</h3><p>Database URLs with embedded passwords</p></div>
+    <div class="card"><h3>🎫 Tokens</h3><p>JWTs, password= and secret= lines in configs</p></div>
+    <div class="card"><h3>💳 Card numbers</h3><p>Checksum-verified, so order numbers don't trigger it</p></div>
+    <div class="card"><h3>🪪 SSNs</h3><p>US Social Security numbers</p></div>
+  </div>
+  <p class="sites">Works on ChatGPT, Claude, Gemini, Copilot, Perplexity, DeepSeek and Grok</p>
+</body></html>

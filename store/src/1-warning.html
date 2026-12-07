@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head>
+<body>
+  <div class="cap"><img src="../../icons/icon128.png" alt=""><div>
+    <h1>Catch secrets before AI sees them</h1>
+    <p>Pasting an API key or password into a chatbot? AI Leak Guard stops you first.</p>
+  </div></div>
+  <div class="win">
+    <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">ai-chat.example.com</span><img class="ext" src="../../icons/icon32.png" alt=""></div>
+    <div class="chat">
+      <div class="msg ai"><div class="who">AI assistant</div>Sure — paste your config and the error and I'll take a look.</div>
+    </div>
+    <div class="input">Message the assistant…</div>
+    <div class="shade">
+      <div class="box">
+        <h2>Sensitive data detected</h2>
+        <div>You're about to paste this into an AI chatbot:<ul><li>AWS access key</li><li>Database URL with password</li></ul></div>
+        <div class="row"><button>Cancel</button><button>Paste anyway</button><button class="primary">Paste redacted</button></div>
+      </div>
+    </div>
+  </div>
+</body></html>

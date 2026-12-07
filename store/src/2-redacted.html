@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head>
+<body>
+  <div class="cap"><img src="../../icons/icon128.png" alt=""><div>
+    <h1>One click to paste a safe version</h1>
+    <p>Secrets are swapped for placeholders. Your question still makes sense.</p>
+  </div></div>
+  <div class="win">
+    <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">ai-chat.example.com</span><img class="ext" src="../../icons/icon32.png" alt=""></div>
+    <div class="chat">
+      <div class="msg ai"><div class="who">AI assistant</div>Sure — paste your config and the error and I'll take a look.</div>
+      <div class="msg me"><div class="who">You</div>Why can't my app connect? Here's my .env:
+<pre>DATABASE_URL=<span class="red">[REDACTED Database URL with password]</span>
+AWS_ACCESS_KEY_ID=<span class="red">[REDACTED AWS access key]</span>
+AWS_REGION=us-east-1
+Error: connect ECONNREFUSED 127.0.0.1:5432</pre></div>
+      <div class="msg ai"><div class="who">AI assistant</div>ECONNREFUSED on 127.0.0.1 means nothing is listening on port 5432 locally. Check that your database is running…</div>
+    </div>
+    <div class="input">Message the assistant…</div>
+  </div>
+</body></html>

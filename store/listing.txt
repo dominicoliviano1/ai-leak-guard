@@ -1,0 +1,65 @@
+=== NAME ===
+AI Leak Guard
+
+
+=== SHORT DESCRIPTION (max 132 characters) ===
+Warns you before you paste API keys, passwords and personal data into ChatGPT, Claude, Gemini and other AI chatbots.
+
+
+=== CATEGORY ===
+Privacy & Security
+
+
+=== DETAILED DESCRIPTION (paste as-is; the store shows plain text) ===
+It only takes one paste. A config file with your AWS key, a stack trace with a database password, a customer record with a card number. Once it's in an AI chat, you can't take it back.
+
+AI Leak Guard checks what you paste into AI chatbots and stops you before secrets or personal data get through.
+
+HOW IT WORKS
+• Paste text into a supported AI chat. If it contains something sensitive, a warning lists what was found.
+• Choose "Paste redacted" to swap each secret for a placeholder like [REDACTED AWS access key]. Your question still makes sense, and the secret stays with you.
+• Or choose "Paste anyway" or "Cancel". It's always your call.
+• Typed a secret by hand? AI Leak Guard also checks your message when you press Enter to send.
+
+WHAT IT DETECTS
+• API keys: AWS, OpenAI, Anthropic, Google, Stripe, Slack, GitHub
+• Private keys: RSA, EC and OpenSSH private key blocks
+• Database connection strings that contain a password
+• JWTs, and password= / secret= / api_key= lines from config files
+• Credit card numbers (checksum-verified, so order numbers and phone numbers don't set it off)
+• US Social Security numbers
+
+ADD YOUR OWN PATTERNS
+Click the toolbar icon to add words or patterns specific to your company: project code names, customer IDs, internal domains. Use plain text or a regular expression. Patterns sync across your Chrome profile and take effect immediately.
+
+PRIVATE BY DESIGN
+• Everything is checked inside your browser.
+• Nothing you paste or type is sent anywhere: no servers, no analytics, no tracking.
+• Your custom patterns are stored in your own Chrome sync storage.
+• The extension only runs on the AI chat sites listed below.
+
+WORKS ON
+ChatGPT, Claude, Gemini, Microsoft Copilot, Perplexity, DeepSeek and Grok.
+
+GOOD TO KNOW
+AI Leak Guard is a safety net, not a guarantee. It checks pasted text and messages sent with Enter. It doesn't catch file uploads, or messages sent by clicking the send button with text that was never pasted. Pattern matching can miss unusual formats, so stay careful with sensitive data.
+
+AI Leak Guard is not affiliated with or endorsed by OpenAI, Anthropic, Google, Microsoft, Perplexity, DeepSeek or xAI.
+
+
+=== PRIVACY TAB: SINGLE PURPOSE ===
+Warns users before they paste or send secrets and personal data (API keys, passwords, card numbers) into AI chatbot websites, and offers to redact them.
+
+
+=== PRIVACY TAB: PERMISSION JUSTIFICATIONS ===
+storage: Saves the user's custom detection patterns (name + text/regex) in chrome.storage.sync so they persist and sync across the user's devices.
+
+Host permissions (content scripts on chatgpt.com, chat.openai.com, claude.ai, gemini.google.com, copilot.microsoft.com, www.perplexity.ai, chat.deepseek.com, grok.com): The extension must read text as it is pasted or sent in these AI chat pages to detect secrets before they are submitted. It runs on no other sites.
+
+Remote code: No. All code is packaged in the extension.
+
+
+=== PRIVACY TAB: DATA USAGE ===
+Collected data: none. Tick no data categories.
+Certify: does not sell data to third parties; does not use or transfer data for purposes unrelated to the single purpose; does not use or transfer data to determine creditworthiness or for lending.
+Note: pasted and typed text is analysed locally in the page and is never stored or transmitted.
